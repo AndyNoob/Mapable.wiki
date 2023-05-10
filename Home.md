@@ -1,8 +1,8 @@
-# Welcome to the Mapable wiki!
+Welcome to the Mapable wiki!
 
-## Getting started
+# Getting started
 [![](https://jitpack.io/v/AndyNoob/Mapable.svg)](https://jitpack.io/#AndyNoob/Mapable)
-### With Maven
+## With Maven
 ```xml
 <repositories>
     <!--other stuff...-->
