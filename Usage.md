@@ -14,7 +14,7 @@ class MapMePls {
 All that is required is:
 ```java
 final MapMePls mapMePls = /* da instance */;
-final Map<String, Object> mapped = mapable.asMap(mapMePls, MapMePls.class /* optional but recommended */);
+final Map<String, Object> mapped = mapable.asMap(mapMePls, /* optional but recommended */ MapMePls.class);
 ```
 Which should output:
 ```java
